@@ -1,0 +1,16 @@
+{
+  "name": "networking-mock-server",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Mock WebSocket server para o desafio de front-end (canal de networking de evento)",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "ws": "^8.18.0"
+  }
+}

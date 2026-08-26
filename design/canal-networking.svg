@@ -1,0 +1,516 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2460 1900" width="2460" height="1900" font-family="Inter, 'Segoe UI', system-ui, -apple-system, sans-serif">
+  <style>
+    .frame { fill:#FFFFFF; stroke:#DCD7CD; stroke-width:1 }
+    .flabel { font-size:13px; font-weight:600; fill:#8A8F94; letter-spacing:.6px }
+    .t-xs { font-size:10px; fill:#8A8F94 }
+    .t-sm { font-size:11.5px; fill:#8A8F94 }
+    .t-md { font-size:13px; fill:#4A4F55 }
+    .t-name { font-size:14px; font-weight:600; fill:#16191D }
+    .t-white { fill:#FFFFFF }
+    .t-title { font-size:20px; font-weight:700; fill:#16191D }
+    .sec { font-size:11px; font-weight:700; fill:#9AA0A6; letter-spacing:1.2px }
+    .line { stroke:#EAE6DE; stroke-width:1 }
+    .ph { font-size:13px; fill:#A5AAAF }
+  </style>
+
+  <rect width="2460" height="1900" fill="#EDEAE3"/>
+
+  <!-- ================= CABEÇALHO DA PRANCHA ================= -->
+  <text x="80" y="72" class="t-title" font-size="30">Canal de Networking · Referência visual</text>
+  <text x="80" y="102" font-size="14" fill="#6E7378">Desafio Front-end Pleno/Sênior — use como norte de layout e hierarquia. Não precisa ser pixel-perfect.</text>
+  <rect x="80" y="120" width="120" height="4" rx="2" fill="#14625D"/>
+
+  <!-- ============================================================
+       01 · CADASTRO NO EVENTO
+       ============================================================ -->
+  <text x="80" y="172" class="flabel">01 · CADASTRO NO EVENTO — 860×560</text>
+  <g transform="translate(80,186)">
+    <rect class="frame" width="860" height="560" rx="14"/>
+
+    <!-- painel de marca -->
+    <path d="M0 14 A14 14 0 0 1 14 0 H340 V560 H14 A14 14 0 0 1 0 546 Z" fill="#14625D"/>
+    <circle cx="60" cy="64" r="20" fill="#FFFFFF" opacity=".14"/>
+    <path d="M52 64 h16 M60 56 v16" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round"/>
+    <text x="40" y="150" class="t-white" font-size="26" font-weight="700">Encontro Nacional</text>
+    <text x="40" y="182" class="t-white" font-size="26" font-weight="700">de Tecnologia 2026</text>
+    <text x="40" y="216" fill="#BEDCD8" font-size="14">Canal de networking em tempo real</text>
+
+    <g fill="#BEDCD8" font-size="13">
+      <circle cx="46" cy="292" r="3" fill="#7BD389"/>
+      <text x="62" y="297">Converse com quem está no evento</text>
+      <circle cx="46" cy="330" r="3" fill="#7BD389"/>
+      <text x="62" y="335">A lista cresce a cada mensagem</text>
+      <circle cx="46" cy="368" r="3" fill="#7BD389"/>
+      <text x="62" y="373">Ativo durante os 3 dias do evento</text>
+    </g>
+    <text x="40" y="508" fill="#8FBAB5" font-size="11.5">1.284 participantes conectados agora</text>
+
+    <!-- formulário -->
+    <text x="384" y="72" class="t-title">Cadastre-se no canal</text>
+    <text x="384" y="98" class="t-md" font-size="13">Leva menos de um minuto. Só o nome é obrigatório.</text>
+
+    <text x="384" y="146" class="t-sm" font-weight="600" fill="#4A4F55">Nome completo *</text>
+    <rect x="384" y="158" width="432" height="44" rx="9" fill="#FFFFFF" stroke="#14625D" stroke-width="1.5"/>
+    <text x="400" y="186" font-size="14" fill="#16191D">Maria Silva</text>
+    <rect x="812" y="176" width="2" height="18" fill="#14625D"/>
+
+    <text x="384" y="234" class="t-sm" font-weight="600" fill="#4A4F55">Empresa</text>
+    <rect x="384" y="246" width="210" height="44" rx="9" fill="#FAF9F6" stroke="#E2DED6"/>
+    <text x="400" y="274" class="ph">Acme</text>
+    <text x="606" y="234" class="t-sm" font-weight="600" fill="#4A4F55">Cargo</text>
+    <rect x="606" y="246" width="210" height="44" rx="9" fill="#FAF9F6" stroke="#E2DED6"/>
+    <text x="622" y="274" class="ph">Front-end Engineer</text>
+
+    <text x="384" y="322" class="t-sm" font-weight="600" fill="#4A4F55">Interesses</text>
+    <g>
+      <rect x="384" y="334" width="86" height="30" rx="15" fill="#EAF2F1" stroke="#C9DEDB"/>
+      <text x="404" y="354" font-size="12.5" fill="#14625D">Vue.js</text>
+      <path d="M456 346 l8 8 M464 346 l-8 8" stroke="#14625D" stroke-width="1.4" stroke-linecap="round"/>
+      <rect x="480" y="334" width="148" height="30" rx="15" fill="#EAF2F1" stroke="#C9DEDB"/>
+      <text x="496" y="354" font-size="12.5" fill="#14625D">Design Systems</text>
+      <path d="M608 346 l8 8 M616 346 l-8 8" stroke="#14625D" stroke-width="1.4" stroke-linecap="round"/>
+      <rect x="638" y="334" width="106" height="30" rx="15" fill="#FFFFFF" stroke="#D6D1C7" stroke-dasharray="4 3"/>
+      <text x="656" y="354" font-size="12.5" fill="#8A8F94">+ adicionar</text>
+    </g>
+
+    <rect x="384" y="398" width="432" height="48" rx="10" fill="#14625D"/>
+    <text x="600" y="428" text-anchor="middle" class="t-white" font-size="15" font-weight="600">Entrar no canal</text>
+
+    <!-- estado de erro -->
+    <rect x="384" y="464" width="432" height="46" rx="9" fill="#FDECEA" stroke="#F0C4BE"/>
+    <circle cx="408" cy="487" r="9" fill="#C0392B"/>
+    <text x="408" y="492" text-anchor="middle" class="t-white" font-size="12" font-weight="700">!</text>
+    <text x="426" y="484" font-size="12.5" font-weight="600" fill="#8E2A1E">Inscrição não encontrada</text>
+    <text x="426" y="500" font-size="11.5" fill="#A15A50">auth:error · verifique o nome usado na inscrição</text>
+    <text x="384" y="532" class="t-xs">Estado de erro exibido acima do botão, sem trocar de tela.</text>
+  </g>
+
+  <!-- ============================================================
+       02 · CANAL — DESKTOP (SPLIT VIEW)
+       ============================================================ -->
+  <text x="1000" y="172" class="flabel">02 · CANAL — DESKTOP SPLIT VIEW — 1380×560 (tela principal)</text>
+  <g transform="translate(1000,186)">
+    <rect class="frame" width="1380" height="560" rx="14"/>
+
+    <!-- topbar -->
+    <path d="M0 14 A14 14 0 0 1 14 0 H1366 A14 14 0 0 1 1380 14 V56 H0 Z" fill="#14625D"/>
+    <text x="24" y="34" class="t-white" font-size="15" font-weight="600">Encontro Nacional de Tecnologia 2026</text>
+    <rect x="1060" y="16" width="104" height="26" rx="13" fill="#FFFFFF" opacity=".16"/>
+    <circle cx="1076" cy="29" r="4.5" fill="#7BD389"/>
+    <text x="1088" y="33" class="t-white" font-size="12">Conectado</text>
+    <text x="1296" y="33" text-anchor="end" class="t-white" font-size="13">Maria Silva</text>
+    <circle cx="1330" cy="28" r="17" fill="#E4572E"/>
+    <text x="1330" y="33" text-anchor="middle" class="t-white" font-size="12" font-weight="700">MS</text>
+
+    <!-- painel esquerdo -->
+    <rect x="0" y="56" width="380" height="504" fill="#FAF9F6"/>
+    <line x1="380" y1="56" x2="380" y2="560" class="line"/>
+
+    <rect x="16" y="72" width="348" height="38" rx="9" fill="#FFFFFF" stroke="#E2DED6"/>
+    <circle cx="38" cy="91" r="6" fill="none" stroke="#A5AAAF" stroke-width="1.6"/>
+    <path d="M43 96 l5 5" stroke="#A5AAAF" stroke-width="1.6" stroke-linecap="round"/>
+    <text x="56" y="96" class="ph" font-size="12.5">Buscar por nome ou empresa</text>
+
+    <text x="18" y="136" class="sec">CONVERSAS · 4</text>
+
+    <!-- item 1 — selecionado -->
+    <rect x="8" y="148" width="364" height="74" rx="10" fill="#EAF2F1"/>
+    <rect x="8" y="148" width="3" height="74" rx="1.5" fill="#14625D"/>
+    <circle cx="46" cy="185" r="21" fill="#17BEBB"/>
+    <text x="46" y="190" text-anchor="middle" class="t-white" font-size="13" font-weight="700">RT</text>
+    <circle cx="60" cy="199" r="6" fill="#FFFFFF"/><circle cx="60" cy="199" r="4" fill="#3F784C"/>
+    <text x="78" y="176" class="t-name">Rafael Tanaka</text>
+    <text x="356" y="176" text-anchor="end" class="t-xs">14:32</text>
+    <text x="78" y="192" class="t-sm">Staff Engineer · Fintech Vector</text>
+    <text x="78" y="211" class="t-md" font-size="12.5">Hmm, e como vocês lidam com recon…</text>
+
+    <!-- item 2 — não lidas -->
+    <circle cx="46" cy="261" r="21" fill="#E4572E"/>
+    <text x="46" y="266" text-anchor="middle" class="t-white" font-size="13" font-weight="700">AM</text>
+    <circle cx="60" cy="275" r="6" fill="#FAF9F6"/><circle cx="60" cy="275" r="4" fill="#3F784C"/>
+    <text x="78" y="252" class="t-name">Ana Beatriz Moraes</text>
+    <text x="356" y="252" text-anchor="end" font-size="10" fill="#E4572E" font-weight="700">14:30</text>
+    <text x="78" y="268" class="t-sm">Head of Product · Nuvem Labs</text>
+    <text x="78" y="287" font-size="12.5" fill="#16191D" font-weight="600">Vamos no coffee break das 15h?</text>
+    <circle cx="348" cy="281" r="11" fill="#E4572E"/>
+    <text x="348" y="286" text-anchor="middle" class="t-white" font-size="11" font-weight="700">3</text>
+
+    <!-- item 3 — digitando -->
+    <circle cx="46" cy="337" r="21" fill="#A15EA5"/>
+    <text x="46" y="342" text-anchor="middle" class="t-white" font-size="13" font-weight="700">CR</text>
+    <circle cx="60" cy="351" r="6" fill="#FAF9F6"/><circle cx="60" cy="351" r="4" fill="#3F784C"/>
+    <text x="78" y="328" class="t-name">Camila Rezende</text>
+    <text x="356" y="328" text-anchor="end" class="t-xs">14:21</text>
+    <text x="78" y="344" class="t-sm">Data Scientist · Instituto Vega</text>
+    <text x="78" y="363" font-size="12.5" fill="#14625D" font-style="italic">digitando…</text>
+
+    <!-- item 4 — offline -->
+    <circle cx="46" cy="413" r="21" fill="#5B5F97"/>
+    <text x="46" y="418" text-anchor="middle" class="t-white" font-size="13" font-weight="700">HS</text>
+    <circle cx="60" cy="427" r="6" fill="#FAF9F6"/><circle cx="60" cy="427" r="4" fill="#B9BEC3"/>
+    <text x="78" y="404" class="t-name">Henrique Salgado</text>
+    <text x="356" y="404" text-anchor="end" class="t-xs">13:58</text>
+    <text x="78" y="420" class="t-sm">DevRel · OpenStack BR</text>
+    <text x="78" y="439" class="t-md" font-size="12.5">Você: Combinado, te chamo depois</text>
+    <path d="M338 434 l4 4 l8 -9" stroke="#8A8F94" stroke-width="1.6" fill="none" stroke-linecap="round"/>
+    <path d="M346 434 l4 4 l8 -9" stroke="#8A8F94" stroke-width="1.6" fill="none" stroke-linecap="round"/>
+
+    <text x="18" y="500" class="t-xs">Ordenada pela mensagem mais recente. Só entra na lista quem trocou mensagem.</text>
+
+    <!-- cabeçalho da conversa -->
+    <rect x="380" y="56" width="1000" height="64" fill="#FFFFFF"/>
+    <line x1="380" y1="120" x2="1380" y2="120" class="line"/>
+    <circle cx="418" cy="88" r="19" fill="#17BEBB"/>
+    <text x="418" y="93" text-anchor="middle" class="t-white" font-size="12" font-weight="700">RT</text>
+    <text x="448" y="84" class="t-name" font-size="15">Rafael Tanaka</text>
+    <text x="448" y="103" font-size="12" fill="#3F784C">online · Staff Engineer na Fintech Vector</text>
+    <circle cx="1318" cy="88" r="6" fill="none" stroke="#A5AAAF" stroke-width="1.6"/>
+    <path d="M1323 93 l5 5" stroke="#A5AAAF" stroke-width="1.6" stroke-linecap="round"/>
+    <circle cx="1352" cy="88" r="9" fill="none" stroke="#A5AAAF" stroke-width="1.6"/>
+    <text x="1352" y="93" text-anchor="middle" font-size="11" fill="#A5AAAF" font-weight="700">i</text>
+
+    <!-- área de mensagens -->
+    <rect x="380" y="120" width="1000" height="360" fill="#F4F2ED"/>
+    <rect x="850" y="134" width="60" height="22" rx="11" fill="#E4E0D7"/>
+    <text x="880" y="149" text-anchor="middle" class="t-xs" font-size="10.5" font-weight="600">HOJE</text>
+
+    <!-- recebida -->
+    <path d="M404 176 h372 a12 12 0 0 1 12 12 v40 a12 12 0 0 1 -12 12 h-372 a12 12 0 0 1 -12 -12 v-40 a4 4 0 0 1 4 -4 z" fill="#FFFFFF" stroke="#EAE6DE"/>
+    <text x="410" y="200" class="t-md" font-size="13">Oi! Vi sua badge na fila do credenciamento —</text>
+    <text x="410" y="218" class="t-md" font-size="13">você também é da área de front-end?</text>
+    <text x="776" y="234" text-anchor="end" class="t-xs" font-size="10">14:28</text>
+
+    <!-- enviada · lido -->
+    <path d="M1044 254 h300 a4 4 0 0 1 4 4 v40 a12 12 0 0 1 -12 12 h-292 a12 12 0 0 1 -12 -12 v-32 a12 12 0 0 1 12 -12 z" fill="#14625D"/>
+    <text x="1062" y="280" class="t-white" font-size="13">Sou sim! Trabalho com Vue há 4 anos.</text>
+    <text x="1300" y="302" text-anchor="end" fill="#BEDCD8" font-size="10">14:30</text>
+    <path d="M1312 296 l4 4 l8 -9" stroke="#7BD389" stroke-width="1.8" fill="none" stroke-linecap="round"/>
+    <path d="M1320 296 l4 4 l8 -9" stroke="#7BD389" stroke-width="1.8" fill="none" stroke-linecap="round"/>
+
+    <!-- recebida 2 -->
+    <path d="M404 330 h330 a12 12 0 0 1 12 12 v22 a12 12 0 0 1 -12 12 h-330 a12 12 0 0 1 -12 -12 v-22 a4 4 0 0 1 4 -4 z" fill="#FFFFFF" stroke="#EAE6DE"/>
+    <text x="410" y="354" class="t-md" font-size="13">Estamos com uma vaga aberta no time.</text>
+    <text x="734" y="370" text-anchor="end" class="t-xs" font-size="10">14:31</text>
+
+    <!-- enviada · enviando -->
+    <path d="M1104 388 h240 a4 4 0 0 1 4 4 v22 a12 12 0 0 1 -12 12 h-232 a12 12 0 0 1 -12 -12 v-14 a12 12 0 0 1 12 -12 z" fill="#14625D" opacity=".72"/>
+    <text x="1120" y="410" class="t-white" font-size="13">Me manda mais detalhes?</text>
+    <circle cx="1332" cy="414" r="6" fill="none" stroke="#BEDCD8" stroke-width="1.4"/>
+    <path d="M1332 411 v3.5 l2.5 2" stroke="#BEDCD8" stroke-width="1.4" stroke-linecap="round" fill="none"/>
+
+    <!-- digitando -->
+    <rect x="392" y="434" width="72" height="34" rx="14" fill="#FFFFFF" stroke="#EAE6DE"/>
+    <circle cx="414" cy="451" r="4" fill="#B9BEC3"/><circle cx="428" cy="451" r="4" fill="#CDD1D5"/><circle cx="442" cy="451" r="4" fill="#E0E3E6"/>
+
+    <!-- botão novas mensagens -->
+    <rect x="792" y="440" width="176" height="30" rx="15" fill="#16191D"/>
+    <path d="M812 450 v8 M808 454 l4 4 l4 -4" stroke="#FFFFFF" stroke-width="1.6" fill="none" stroke-linecap="round"/>
+    <text x="826" y="460" class="t-white" font-size="12" font-weight="600">3 novas mensagens</text>
+
+    <!-- composer -->
+    <rect x="380" y="480" width="1000" height="80" fill="#FFFFFF"/>
+    <rect x="404" y="496" width="880" height="48" rx="24" fill="#F4F2ED" stroke="#E2DED6"/>
+    <text x="428" y="526" class="ph">Escreva uma mensagem para Rafael…</text>
+    <text x="1264" y="526" text-anchor="end" class="t-xs" font-size="10">Enter envia · Shift+Enter quebra linha</text>
+    <circle cx="1332" cy="520" r="24" fill="#14625D"/>
+    <path d="M1322 520 l20 -8 l-8 20 l-3 -9 z" fill="#FFFFFF"/>
+  </g>
+
+  <!-- ============================================================
+       03 · ESTADO VAZIO
+       ============================================================ -->
+  <text x="80" y="812" class="flabel">03 · PRIMEIRO ACESSO — LISTA VAZIA — 860×460</text>
+  <g transform="translate(80,826)">
+    <rect class="frame" width="860" height="460" rx="14"/>
+    <path d="M0 14 A14 14 0 0 1 14 0 H846 A14 14 0 0 1 860 14 V52 H0 Z" fill="#14625D"/>
+    <text x="24" y="32" class="t-white" font-size="14" font-weight="600">Encontro Nacional de Tecnologia 2026</text>
+    <rect x="672" y="14" width="122" height="24" rx="12" fill="#FFFFFF" opacity=".16"/>
+    <circle cx="688" cy="26" r="4.5" fill="#F2B705"/>
+    <text x="700" y="30" class="t-white" font-size="11.5">Conectando…</text>
+    <circle cx="826" cy="26" r="15" fill="#E4572E"/>
+    <text x="826" y="31" text-anchor="middle" class="t-white" font-size="11" font-weight="700">MS</text>
+
+    <rect x="0" y="52" width="330" height="408" fill="#FAF9F6"/>
+    <line x1="330" y1="52" x2="330" y2="460" class="line"/>
+    <rect x="16" y="68" width="298" height="36" rx="9" fill="#FFFFFF" stroke="#E2DED6"/>
+    <text x="40" y="91" class="ph" font-size="12">Buscar por nome ou empresa</text>
+    <circle cx="165" cy="214" r="38" fill="#EFEDE6"/>
+    <path d="M148 208 h34 a6 6 0 0 1 6 6 v16 a6 6 0 0 1 -6 6 h-20 l-10 9 v-9 h-4 a6 6 0 0 1 -6 -6 v-16 a6 6 0 0 1 6 -6 z" fill="#CFCBC1"/>
+    <text x="165" y="284" text-anchor="middle" class="t-name" font-size="14">Nenhuma conversa ainda</text>
+    <text x="165" y="308" text-anchor="middle" class="t-sm" font-size="12">Quando alguém do evento te enviar</text>
+    <text x="165" y="326" text-anchor="middle" class="t-sm" font-size="12">uma mensagem, ela aparece aqui.</text>
+
+    <rect x="330" y="52" width="530" height="408" fill="#F4F2ED"/>
+    <circle cx="595" cy="196" r="52" fill="#E7E3DA"/>
+    <circle cx="578" cy="188" r="14" fill="#CFCBC1"/>
+    <circle cx="608" cy="188" r="14" fill="#BDB9AF"/>
+    <path d="M556 224 a22 22 0 0 1 44 0 z" fill="#CFCBC1"/>
+    <path d="M588 224 a22 22 0 0 1 44 0 z" fill="#BDB9AF"/>
+    <text x="595" y="290" text-anchor="middle" class="t-title" font-size="18">Aguardando participantes</text>
+    <text x="595" y="318" text-anchor="middle" class="t-md" font-size="13">Você está visível no canal do evento. Assim que</text>
+    <text x="595" y="338" text-anchor="middle" class="t-md" font-size="13">alguém te escrever, a conversa começa por aqui.</text>
+    <rect x="509" y="362" width="172" height="34" rx="17" fill="#FFFFFF" stroke="#DCD7CD"/>
+    <circle cx="530" cy="379" r="4.5" fill="#F2B705"/>
+    <text x="543" y="384" class="t-md" font-size="12">Escutando o canal…</text>
+  </g>
+
+  <!-- ============================================================
+       04 · MOBILE — LISTA
+       ============================================================ -->
+  <text x="1000" y="812" class="flabel">04 · MOBILE — LISTA</text>
+  <g transform="translate(1000,826)">
+    <rect class="frame" width="340" height="620" rx="20"/>
+    <path d="M0 20 A20 20 0 0 1 20 0 H320 A20 20 0 0 1 340 20 V44 H0 Z" fill="#14625D"/>
+    <text x="20" y="28" class="t-white" font-size="10" opacity=".8">9:41</text>
+    <rect x="290" y="20" width="24" height="10" rx="3" fill="#FFFFFF" opacity=".7"/>
+    <rect x="0" y="44" width="340" height="56" fill="#14625D"/>
+    <text x="20" y="70" class="t-white" font-size="15" font-weight="700">Networking</text>
+    <circle cx="26" cy="86" r="4" fill="#7BD389"/>
+    <text x="38" y="90" fill="#BEDCD8" font-size="10.5">Conectado</text>
+    <circle cx="312" cy="76" r="16" fill="#E4572E"/>
+    <text x="312" y="81" text-anchor="middle" class="t-white" font-size="11" font-weight="700">MS</text>
+
+    <rect x="14" y="114" width="312" height="36" rx="18" fill="#F4F2ED" stroke="#E2DED6"/>
+    <circle cx="36" cy="132" r="6" fill="none" stroke="#A5AAAF" stroke-width="1.5"/>
+    <path d="M41 137 l4 4" stroke="#A5AAAF" stroke-width="1.5" stroke-linecap="round"/>
+    <text x="54" y="136" class="ph" font-size="12">Buscar</text>
+
+    <g>
+      <circle cx="40" cy="192" r="19" fill="#E4572E"/>
+      <text x="40" y="197" text-anchor="middle" class="t-white" font-size="12" font-weight="700">AM</text>
+      <circle cx="53" cy="205" r="5.5" fill="#FFFFFF"/><circle cx="53" cy="205" r="3.5" fill="#3F784C"/>
+      <text x="70" y="184" class="t-name" font-size="13">Ana Beatriz</text>
+      <text x="324" y="184" text-anchor="end" font-size="10" fill="#E4572E" font-weight="700">14:30</text>
+      <text x="70" y="202" font-size="11.5" fill="#16191D" font-weight="600">Vamos no coffee break?</text>
+      <circle cx="312" cy="200" r="10" fill="#E4572E"/>
+      <text x="312" y="204" text-anchor="middle" class="t-white" font-size="10" font-weight="700">3</text>
+      <line x1="70" y1="224" x2="326" y2="224" class="line"/>
+
+      <circle cx="40" cy="256" r="19" fill="#17BEBB"/>
+      <text x="40" y="261" text-anchor="middle" class="t-white" font-size="12" font-weight="700">RT</text>
+      <circle cx="53" cy="269" r="5.5" fill="#FFFFFF"/><circle cx="53" cy="269" r="3.5" fill="#3F784C"/>
+      <text x="70" y="248" class="t-name" font-size="13">Rafael Tanaka</text>
+      <text x="324" y="248" text-anchor="end" class="t-xs" font-size="10">14:32</text>
+      <text x="70" y="266" class="t-md" font-size="11.5">Hmm, e como vocês lidam…</text>
+      <line x1="70" y1="288" x2="326" y2="288" class="line"/>
+
+      <circle cx="40" cy="320" r="19" fill="#A15EA5"/>
+      <text x="40" y="325" text-anchor="middle" class="t-white" font-size="12" font-weight="700">CR</text>
+      <circle cx="53" cy="333" r="5.5" fill="#FFFFFF"/><circle cx="53" cy="333" r="3.5" fill="#3F784C"/>
+      <text x="70" y="312" class="t-name" font-size="13">Camila Rezende</text>
+      <text x="324" y="312" text-anchor="end" class="t-xs" font-size="10">14:21</text>
+      <text x="70" y="330" font-size="11.5" fill="#14625D" font-style="italic">digitando…</text>
+      <line x1="70" y1="352" x2="326" y2="352" class="line"/>
+
+      <circle cx="40" cy="384" r="19" fill="#5B5F97"/>
+      <text x="40" y="389" text-anchor="middle" class="t-white" font-size="12" font-weight="700">HS</text>
+      <circle cx="53" cy="397" r="5.5" fill="#FFFFFF"/><circle cx="53" cy="397" r="3.5" fill="#B9BEC3"/>
+      <text x="70" y="376" class="t-name" font-size="13">Henrique Salgado</text>
+      <text x="324" y="376" text-anchor="end" class="t-xs" font-size="10">13:58</text>
+      <text x="70" y="394" class="t-md" font-size="11.5">Você: Combinado, te chamo…</text>
+      <line x1="70" y1="416" x2="326" y2="416" class="line"/>
+
+      <circle cx="40" cy="448" r="19" fill="#76B041"/>
+      <text x="40" y="453" text-anchor="middle" class="t-white" font-size="12" font-weight="700">JP</text>
+      <text x="70" y="440" class="t-name" font-size="13">Juliana Prado</text>
+      <text x="324" y="440" text-anchor="end" class="t-xs" font-size="10">ontem</text>
+      <text x="70" y="458" class="t-md" font-size="11.5">Adorei sua pergunta no painel</text>
+    </g>
+
+    <rect x="0" y="520" width="340" height="100" fill="#FAF9F6"/>
+    <line x1="0" y1="520" x2="340" y2="520" class="line"/>
+    <text x="20" y="546" class="t-xs" font-size="10">No mobile a conversa é outra rota —</text>
+    <text x="20" y="562" class="t-xs" font-size="10">tocar num contato navega, com botão voltar.</text>
+    <rect x="120" y="592" width="100" height="4" rx="2" fill="#CFCBC1"/>
+  </g>
+
+  <!-- ============================================================
+       05 · MOBILE — CONVERSA
+       ============================================================ -->
+  <text x="1380" y="812" class="flabel">05 · MOBILE — CONVERSA</text>
+  <g transform="translate(1380,826)">
+    <rect class="frame" width="340" height="620" rx="20"/>
+    <path d="M0 20 A20 20 0 0 1 20 0 H320 A20 20 0 0 1 340 20 V44 H0 Z" fill="#14625D"/>
+    <text x="20" y="28" class="t-white" font-size="10" opacity=".8">9:41</text>
+    <rect x="290" y="20" width="24" height="10" rx="3" fill="#FFFFFF" opacity=".7"/>
+    <rect x="0" y="44" width="340" height="56" fill="#14625D"/>
+    <path d="M28 72 l-9 -9 l9 -9" stroke="#FFFFFF" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="56" cy="72" r="16" fill="#17BEBB"/>
+    <text x="56" y="77" text-anchor="middle" class="t-white" font-size="11" font-weight="700">RT</text>
+    <text x="80" y="68" class="t-white" font-size="14" font-weight="600">Rafael Tanaka</text>
+    <text x="80" y="85" fill="#BEDCD8" font-size="10.5">online · digitando…</text>
+
+    <rect x="0" y="100" width="340" height="440" fill="#F4F2ED"/>
+    <rect x="150" y="112" width="46" height="20" rx="10" fill="#E4E0D7"/>
+    <text x="173" y="126" text-anchor="middle" class="t-xs" font-size="9.5" font-weight="600">HOJE</text>
+
+    <path d="M16 146 h206 a12 12 0 0 1 12 12 v34 a12 12 0 0 1 -12 12 h-206 a12 12 0 0 1 -12 -12 v-34 a4 4 0 0 1 4 -4 z" fill="#FFFFFF" stroke="#EAE6DE"/>
+    <text x="22" y="168" class="t-md" font-size="12">Oi! Vi sua badge na fila do</text>
+    <text x="22" y="184" class="t-md" font-size="12">credenciamento :)</text>
+    <text x="222" y="199" text-anchor="end" class="t-xs" font-size="9.5">14:28</text>
+
+    <path d="M118 218 h202 a4 4 0 0 1 4 4 v22 a12 12 0 0 1 -12 12 h-194 a12 12 0 0 1 -12 -12 v-14 a12 12 0 0 1 12 -12 z" fill="#14625D"/>
+    <text x="132" y="240" class="t-white" font-size="12">Sou sim! Vue há 4 anos.</text>
+    <text x="288" y="252" text-anchor="end" fill="#BEDCD8" font-size="9.5">14:30</text>
+    <path d="M296 246 l3.5 3.5 l7 -8" stroke="#7BD389" stroke-width="1.6" fill="none" stroke-linecap="round"/>
+    <path d="M303 246 l3.5 3.5 l7 -8" stroke="#7BD389" stroke-width="1.6" fill="none" stroke-linecap="round"/>
+
+    <path d="M16 274 h218 a12 12 0 0 1 12 12 v22 a12 12 0 0 1 -12 12 h-218 a12 12 0 0 1 -12 -12 v-22 a4 4 0 0 1 4 -4 z" fill="#FFFFFF" stroke="#EAE6DE"/>
+    <text x="22" y="298" class="t-md" font-size="12">Temos uma vaga aberta no time</text>
+    <text x="234" y="314" text-anchor="end" class="t-xs" font-size="9.5">14:31</text>
+
+    <!-- falhou -->
+    <path d="M132 334 h188 a4 4 0 0 1 4 4 v22 a12 12 0 0 1 -12 12 h-180 a12 12 0 0 1 -12 -12 v-14 a12 12 0 0 1 12 -12 z" fill="#FFFFFF" stroke="#E5A79E" stroke-width="1.5"/>
+    <text x="146" y="356" font-size="12" fill="#8E2A1E">Me manda mais detalhes?</text>
+    <text x="324" y="384" text-anchor="end" font-size="10" fill="#C0392B" font-weight="600">Falhou · Tentar novamente</text>
+
+    <rect x="16" y="400" width="66" height="30" rx="14" fill="#FFFFFF" stroke="#EAE6DE"/>
+    <circle cx="36" cy="415" r="3.5" fill="#B9BEC3"/><circle cx="49" cy="415" r="3.5" fill="#CDD1D5"/><circle cx="62" cy="415" r="3.5" fill="#E0E3E6"/>
+
+    <!-- banner reconectando -->
+    <rect x="0" y="452" width="340" height="30" fill="#FDF3D9"/>
+    <circle cx="24" cy="467" r="4.5" fill="#F2B705"/>
+    <text x="38" y="472" font-size="11" fill="#7A5B08">Sem conexão — reconectando em 4s…</text>
+    <text x="38" y="500" class="t-xs" font-size="10">2 mensagens na fila de envio</text>
+
+    <rect x="0" y="540" width="340" height="80" fill="#FFFFFF"/>
+    <line x1="0" y1="540" x2="340" y2="540" class="line"/>
+    <rect x="14" y="556" width="256" height="44" rx="22" fill="#F4F2ED" stroke="#E2DED6"/>
+    <text x="34" y="583" class="ph" font-size="12">Mensagem…</text>
+    <circle cx="300" cy="578" r="22" fill="#14625D"/>
+    <path d="M291 578 l18 -7 l-7 18 l-3 -8 z" fill="#FFFFFF"/>
+  </g>
+
+  <!-- ============================================================
+       06 · ESTADOS E COMPONENTES
+       ============================================================ -->
+  <text x="1760" y="812" class="flabel">06 · ESTADOS E COMPONENTES</text>
+  <g transform="translate(1760,826)">
+    <rect class="frame" width="620" height="620" rx="14"/>
+
+    <text x="24" y="42" class="sec">STATUS DA MENSAGEM ENVIADA</text>
+    <circle cx="36" cy="72" r="8" fill="none" stroke="#A5AAAF" stroke-width="1.5"/>
+    <path d="M36 68 v4.5 l3 2.5" stroke="#A5AAAF" stroke-width="1.5" fill="none" stroke-linecap="round"/>
+    <text x="58" y="77" class="t-md">Enviando — bolha em 72% de opacidade, otimista</text>
+    <path d="M30 104 l5 5 l10 -11" stroke="#8A8F94" stroke-width="1.8" fill="none" stroke-linecap="round"/>
+    <text x="58" y="109" class="t-md">Enviado — chegou o message:ack</text>
+    <path d="M26 136 l5 5 l10 -11" stroke="#8A8F94" stroke-width="1.8" fill="none" stroke-linecap="round"/>
+    <path d="M34 136 l5 5 l10 -11" stroke="#8A8F94" stroke-width="1.8" fill="none" stroke-linecap="round"/>
+    <text x="58" y="141" class="t-md">Entregue — message:status delivered</text>
+    <path d="M26 168 l5 5 l10 -11" stroke="#14625D" stroke-width="1.8" fill="none" stroke-linecap="round"/>
+    <path d="M34 168 l5 5 l10 -11" stroke="#14625D" stroke-width="1.8" fill="none" stroke-linecap="round"/>
+    <text x="58" y="173" class="t-md">Lido — message:status read</text>
+    <circle cx="36" cy="200" r="8" fill="#C0392B"/>
+    <text x="36" y="205" text-anchor="middle" class="t-white" font-size="10" font-weight="700">!</text>
+    <text x="58" y="205" class="t-md">Falhou — <tspan fill="#C0392B" font-weight="600">ação de reenviar obrigatória</tspan></text>
+
+    <line x1="24" y1="228" x2="596" y2="228" class="line"/>
+
+    <text x="24" y="262" class="sec">ESTADO DA CONEXÃO</text>
+    <rect x="24" y="278" width="112" height="30" rx="15" fill="#E8F5EC" stroke="#B9DCC5"/>
+    <circle cx="44" cy="293" r="4.5" fill="#3F784C"/>
+    <text x="58" y="298" font-size="12" fill="#2C5637">Conectado</text>
+    <rect x="148" y="278" width="118" height="30" rx="15" fill="#FDF3D9" stroke="#EBD79A"/>
+    <circle cx="168" cy="293" r="4.5" fill="#F2B705"/>
+    <text x="182" y="298" font-size="12" fill="#7A5B08">Conectando…</text>
+    <rect x="278" y="278" width="164" height="30" rx="15" fill="#FDF3D9" stroke="#EBD79A"/>
+    <circle cx="298" cy="293" r="4.5" fill="#F2B705"/>
+    <text x="312" y="298" font-size="12" fill="#7A5B08">Reconectando em 4s…</text>
+    <rect x="454" y="278" width="142" height="30" rx="15" fill="#FDECEA" stroke="#F0C4BE"/>
+    <circle cx="474" cy="293" r="4.5" fill="#C0392B"/>
+    <text x="488" y="298" font-size="12" fill="#8E2A1E">Offline · fila (2)</text>
+
+    <line x1="24" y1="336" x2="596" y2="336" class="line"/>
+
+    <text x="24" y="370" class="sec">NÃO LIDAS · PRESENÇA · AVATAR</text>
+    <circle cx="40" cy="400" r="11" fill="#E4572E"/><text x="40" y="405" text-anchor="middle" class="t-white" font-size="11" font-weight="700">3</text>
+    <circle cx="80" cy="400" r="11" fill="#E4572E"/><text x="80" y="405" text-anchor="middle" class="t-white" font-size="11" font-weight="700">12</text>
+    <rect x="106" y="389" width="34" height="22" rx="11" fill="#E4572E"/><text x="123" y="405" text-anchor="middle" class="t-white" font-size="11" font-weight="700">99+</text>
+    <circle cx="186" cy="400" r="6" fill="#3F784C"/><text x="200" y="405" class="t-sm">online</text>
+    <circle cx="262" cy="400" r="6" fill="#B9BEC3"/><text x="276" y="405" class="t-sm">offline</text>
+    <circle cx="372" cy="400" r="19" fill="#17BEBB"/><text x="372" y="405" text-anchor="middle" class="t-white" font-size="12" font-weight="700">RT</text>
+    <text x="400" y="396" class="t-sm">iniciais + avatarColor</text>
+    <text x="400" y="412" class="t-sm">vindo do payload do servidor</text>
+
+    <line x1="24" y1="440" x2="596" y2="440" class="line"/>
+
+    <text x="24" y="474" class="sec">ANATOMIA DO ITEM DA LISTA</text>
+    <rect x="24" y="490" width="420" height="74" rx="10" fill="#FAF9F6" stroke="#E2DED6" stroke-dasharray="4 3"/>
+    <circle cx="62" cy="527" r="21" fill="#17BEBB"/>
+    <text x="62" y="532" text-anchor="middle" class="t-white" font-size="13" font-weight="700">RT</text>
+    <text x="94" y="518" class="t-name">Nome</text>
+    <text x="428" y="518" text-anchor="end" class="t-xs">hora</text>
+    <text x="94" y="534" class="t-sm">cargo · empresa</text>
+    <text x="94" y="553" class="t-md" font-size="12.5">prévia da última mensagem…</text>
+    <text x="460" y="504" class="t-xs" font-size="10">altura 74px</text>
+    <text x="460" y="522" class="t-xs" font-size="10">avatar 42px</text>
+    <text x="460" y="540" class="t-xs" font-size="10">padding 16px</text>
+    <text x="460" y="558" class="t-xs" font-size="10">gap interno 4px</text>
+    <text x="24" y="590" class="t-xs">Prévia com ellipsis numa linha. Hora relativa: agora · há 3 min · 14:32 · ontem.</text>
+  </g>
+
+  <!-- ============================================================
+       07 · TOKENS
+       ============================================================ -->
+  <text x="80" y="1490" class="flabel">07 · TOKENS DE DESIGN (sugestão — pode adaptar, mas mantenha a hierarquia)</text>
+  <g transform="translate(80,1504)">
+    <rect class="frame" width="2300" height="330" rx="14"/>
+
+    <text x="32" y="42" class="sec">CORES</text>
+    <g>
+      <rect x="32" y="58" width="104" height="60" rx="8" fill="#14625D"/>
+      <text x="32" y="134" class="t-xs" font-size="10">primary</text><text x="32" y="148" class="t-xs" font-size="10">#14625D</text>
+      <rect x="152" y="58" width="104" height="60" rx="8" fill="#E4572E"/>
+      <text x="152" y="134" class="t-xs" font-size="10">accent</text><text x="152" y="148" class="t-xs" font-size="10">#E4572E</text>
+      <rect x="272" y="58" width="104" height="60" rx="8" fill="#F4F2ED"/>
+      <text x="272" y="134" class="t-xs" font-size="10">background</text><text x="272" y="148" class="t-xs" font-size="10">#F4F2ED</text>
+      <rect x="392" y="58" width="104" height="60" rx="8" fill="#FFFFFF" stroke="#E2DED6"/>
+      <text x="392" y="134" class="t-xs" font-size="10">surface</text><text x="392" y="148" class="t-xs" font-size="10">#FFFFFF</text>
+      <rect x="512" y="58" width="104" height="60" rx="8" fill="#16191D"/>
+      <text x="512" y="134" class="t-xs" font-size="10">ink</text><text x="512" y="148" class="t-xs" font-size="10">#16191D</text>
+      <rect x="632" y="58" width="104" height="60" rx="8" fill="#6E7378"/>
+      <text x="632" y="134" class="t-xs" font-size="10">muted</text><text x="632" y="148" class="t-xs" font-size="10">#6E7378</text>
+      <rect x="752" y="58" width="104" height="60" rx="8" fill="#E2DED6"/>
+      <text x="752" y="134" class="t-xs" font-size="10">border</text><text x="752" y="148" class="t-xs" font-size="10">#E2DED6</text>
+      <rect x="872" y="58" width="104" height="60" rx="8" fill="#3F784C"/>
+      <text x="872" y="134" class="t-xs" font-size="10">success</text><text x="872" y="148" class="t-xs" font-size="10">#3F784C</text>
+      <rect x="992" y="58" width="104" height="60" rx="8" fill="#F2B705"/>
+      <text x="992" y="134" class="t-xs" font-size="10">warning</text><text x="992" y="148" class="t-xs" font-size="10">#F2B705</text>
+      <rect x="1112" y="58" width="104" height="60" rx="8" fill="#C0392B"/>
+      <text x="1112" y="134" class="t-xs" font-size="10">danger</text><text x="1112" y="148" class="t-xs" font-size="10">#C0392B</text>
+    </g>
+
+    <line x1="1272" y1="40" x2="1272" y2="290" class="line"/>
+
+    <text x="1312" y="42" class="sec">TIPOGRAFIA</text>
+    <text x="1312" y="80" font-size="20" font-weight="700" fill="#16191D">Título 20/700</text>
+    <text x="1312" y="112" font-size="15" font-weight="600" fill="#16191D">Nome do contato 15/600</text>
+    <text x="1312" y="140" font-size="13" fill="#4A4F55">Corpo e mensagens 13/400</text>
+    <text x="1312" y="166" font-size="11.5" fill="#8A8F94">Metadados e legendas 11.5/400</text>
+    <text x="1312" y="196" class="t-xs">Família: Inter ou a fonte de sistema. Altura de linha 1.45 no corpo.</text>
+
+    <line x1="1660" y1="40" x2="1660" y2="290" class="line"/>
+
+    <text x="1700" y="42" class="sec">ESPAÇAMENTO · RAIO · ELEVAÇÃO</text>
+    <g fill="#14625D" opacity=".8">
+      <rect x="1700" y="62" width="4" height="20"/><rect x="1716" y="62" width="8" height="20"/>
+      <rect x="1736" y="62" width="12" height="20"/><rect x="1760" y="62" width="16" height="20"/>
+      <rect x="1788" y="62" width="24" height="20"/><rect x="1824" y="62" width="32" height="20"/>
+    </g>
+    <text x="1700" y="98" class="t-xs" font-size="10">4 · 8 · 12 · 16 · 24 · 32</text>
+    <rect x="1700" y="122" width="44" height="44" rx="8" fill="#EFEDE6" stroke="#DCD7CD"/>
+    <text x="1700" y="182" class="t-xs" font-size="10">radius-md 8</text>
+    <rect x="1768" y="122" width="44" height="44" rx="14" fill="#EFEDE6" stroke="#DCD7CD"/>
+    <text x="1768" y="182" class="t-xs" font-size="10">bolha 14</text>
+    <rect x="1836" y="122" width="44" height="44" rx="22" fill="#EFEDE6" stroke="#DCD7CD"/>
+    <text x="1836" y="182" class="t-xs" font-size="10">pill 999</text>
+    <text x="1700" y="216" class="t-xs">Breakpoint de troca de layout: 768px. Abaixo disso, lista e conversa viram rotas distintas.</text>
+    <text x="1700" y="238" class="t-xs">Bolha de mensagem: máx. 68% da largura da área de conversa.</text>
+    <text x="1700" y="260" class="t-xs">Foco visível: outline 2px em #14625D com offset 2px em todo elemento interativo.</text>
+
+    <text x="32" y="196" class="sec">LIBERDADE CRIATIVA</text>
+    <text x="32" y="224" class="t-md" font-size="13">Esta prancha define hierarquia, densidade e estados — não é um pedido de cópia pixel a pixel.</text>
+    <text x="32" y="248" class="t-md" font-size="13">Trocar a paleta, a fonte ou o layout é permitido e bem-visto, desde que todos os estados</text>
+    <text x="32" y="272" class="t-md" font-size="13">representados aqui continuem existindo e o README explique a decisão.</text>
+  </g>
+</svg>
